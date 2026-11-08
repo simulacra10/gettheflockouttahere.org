@@ -5,6 +5,19 @@ Format based on Keep a Changelog (keepachangelog.com).
 
 ## [Unreleased]
 
+## [2026-11-07]
+### Fixed
+- Removed a committed Emacs autosave file
+  (`content/updates/candidate-survey/#index.md#`), which Hugo was
+  publishing as a static resource inside the post bundle, and added editor
+  autosave/backup patterns (`#*#`, `.#*`, `*~`) to `.gitignore`.
+- The `updates` archetype now defaults to `draft: false`, matching
+  `archetypes/default.org`, so new posts don't get left out of the build
+  by accident.
+- Updated the GitHub Pages workflow comment, which still described the
+  Cloudflare deploy as upcoming, and filled in the ARCHITECTURE.md
+  maintainer.
+
 ## [2026-08-01]
 ### Added
 - Added a new "How Bad Does It Have to Get?" update post. Same authoring

@@ -1,8 +1,8 @@
 # gettheflockouttahere.org — Site Architecture Document
 
 **Status:** Draft v0.1
-**Last updated:** 2026-07-30
-**Maintainer:** (fill in)
+**Last updated:** 2026-11-07
+**Maintainer:** Norman Bauer
 
 ## 1. Purpose and scope
 

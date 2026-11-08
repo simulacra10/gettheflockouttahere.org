@@ -3,3 +3,8 @@
 /node_modules/
 /static/css/main.css
 .hugo_build.lock
+
+# Editor autosave / backup files
+#*#
+.#*
+*~

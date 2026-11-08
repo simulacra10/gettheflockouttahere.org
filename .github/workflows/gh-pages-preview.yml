@@ -1,10 +1,12 @@
 name: Preview on GitHub Pages
 
-# Temporary preview deployment while the site isn't on Cloudflare Pages yet.
-# baseURL is overridden at build time to the GitHub Pages project-site URL
-# so links resolve correctly under /gettheflockouttahere.org/ — the
-# checked-in config/_default/hugo.yaml keeps the real production baseURL
-# for the eventual Cloudflare deploy.
+# Secondary preview build. Production deploys separately: Cloudflare's Git
+# integration builds every push to main and ships it as a Cloudflare Worker
+# serving static assets (see wrangler.toml). This workflow only publishes a
+# GitHub Pages copy of the same build. baseURL is overridden at build time
+# to the GitHub Pages project-site URL so links resolve correctly under
+# /gettheflockouttahere.org/; the checked-in config/_default/hugo.yaml
+# keeps the real production baseURL.
 
 on:
   push:
