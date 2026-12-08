@@ -4,6 +4,15 @@ All notable changes to this repository are documented here.
 Format based on Keep a Changelog (keepachangelog.com).
 
 ## [Unreleased]
+### Added
+- `/llms.txt` (llmstxt.org), generated on every build from
+  `themes/deflock/layouts/index.llms.txt` via a new `LLMS` output format
+  on the home page. It describes the campaign and lists key pages, every
+  published update (with summaries), Easton officials from
+  `data/council.yaml`, and community links. Links point at each page's
+  plain-text `index.txt` rendition, and drafts are excluded automatically.
+- Added a `summary` to the Talbot County Council survey results post so
+  its listing (and llms.txt entry) isn't an auto-truncated excerpt.
 
 ## [2026-11-07]
 ### Fixed

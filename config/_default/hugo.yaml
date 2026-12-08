@@ -30,12 +30,20 @@ outputFormats:
     mediaType: "text/plain"
     baseName: "index"
     isPlainText: true
+  # /llms.txt: a Markdown map of the site for LLMs (llmstxt.org), built
+  # from themes/deflock/layouts/index.llms.txt.
+  LLMS:
+    mediaType: "text/plain"
+    baseName: "llms"
+    isPlainText: true
+    notAlternative: true
 
 outputs:
   home:
     - HTML
     - RSS
     - TXT
+    - LLMS
   section:
     - HTML
     - RSS

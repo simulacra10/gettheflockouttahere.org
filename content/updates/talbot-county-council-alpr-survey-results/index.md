@@ -2,6 +2,7 @@
 title: "Talbot County Council Candidate ALPR Survey Results"
 date: 2026-10-09
 draft: false
+summary: "Results of our five-question survey of Talbot County Council candidates on fixed-point ALPR cameras and mass surveillance. Frank Gunsallus and Dave Stepp completed it, and Susan Delean-Botkin sent a general statement on Flock cameras."
 ---
 
 DeFlock Easton asked Talbot County Council candidates where they stand on fixed-point Automated License Plate Reader (ALPR) systems. The five questions cover county deployment, government access to private ALPR databases, searches of past vehicle movements, data sharing with outside agencies, and limits on the technology.

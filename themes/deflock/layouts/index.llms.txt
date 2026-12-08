@@ -1,0 +1,74 @@
+{{- /*
+  /llms.txt — a Markdown guide to this site for large language models
+  (https://llmstxt.org). Rebuilt on every Hugo build: page descriptions
+  come from front matter, the updates list from the updates section, and
+  officials from data/council.yaml, so new posts appear automatically.
+  Links point at each page's plain-text (index.txt) rendition.
+*/ -}}
+{{- define "txtlink" -}}
+{{- with .OutputFormats.Get "txt" }}{{ .Permalink }}{{ else }}{{ .Permalink }}{{ end -}}
+{{- end -}}
+{{- define "blurb" -}}
+{{- $s := .Params.summary | default .Description -}}
+{{- if not $s }}{{ $s = .Summary | plainify | htmlUnescape | truncate 240 }}{{ end -}}
+{{- $s | plainify | htmlUnescape | replaceRE `\s+` " " | replaceRE `^\s+|\s+$` "" -}}
+{{- end -}}
+# {{ site.Title }} (Get the Flock Outta Here)
+
+> {{ site.Params.description | replaceRE `\s+` " " | replaceRE `^\s+|\s+$` "" }} The campaign's goal is to get the Flock Safety automatic license plate reader (ALPR) cameras in Easton removed and to get the Town of Easton to pass an ordinance banning ALPRs and other systems that track the movements of people suspected of no crime.
+
+{{ site.Params.footer_note | replaceRE `\s+` " " | replaceRE `^\s+|\s+$` "" }} It was founded by Easton resident Norman Bauer, takes no direction from political parties or surveillance vendors, and plans to disband once its local objective is met.
+
+## About the campaign
+
+- **Location:** Easton, the county seat of Talbot County, on Maryland's Eastern Shore.
+- **The issue:** Three Flock Safety ALPR cameras have been visually identified near the Lowe's on Glebe Road in Easton. ALPRs photograph and identify nearly every passing vehicle, record the time and location, check plates against watchlists, and keep the records searchable. That turns ordinary driving into a location history of people who are suspected of no crime.
+- **Open questions:** Who owns the Lowe's cameras (Lowe's ownership has not been officially confirmed), who can access the data, how long it is kept, and whether any public body ever authorized them. As of the latest updates, none of these has been publicly answered.
+- **The Axon plate reader:** In August 2026 a fourth ALPR camera, an Axon unit, went up near Walmart and was taken down by August 25. Separately, documents obtained by resident Brandon Hare show the Easton Police Department signed a trial agreement with Axon on May 21, 2026, for an Outpost stationary license plate reader. Brandon reports it was operating on Elliott Road during the August 17 Town Council meeting and recorded 66,186 plates in 11 days. When Council President Don Abbatiello asked Police Chief Alan Lowrey about Flock at that meeting, the Chief said the Town was not using Flock, and the Axon camera was apparently not mentioned. The campaign has asked the Mayor, Council, and Chief in writing who authorized it, what happened to the data, and whether other such systems are in use.
+- **What the campaign wants:** Removal of the existing cameras, and adoption of the campaign's draft ordinance. It amends Chapter 18 of the Town of Easton Code to prohibit automated license plate readers, automated vehicle surveillance, and government collection of, access to, use of, or disclosure of the resulting data, whoever owns the equipment.
+- **Position on regulation:** The campaign argues that policies limiting retention or use are not enough, because they depend on the same officials they constrain. The safest protection is to stop the government from collecting pattern-of-life data at all.
+- **Principles:** Being visible in public is not consent to being tracked. Suspicionless mass collection resembles the general warrants and writs of assistance that the American founders rejected. Easton never asked residents to consent to this surveillance.
+
+## Key pages
+{{ range slice "/what-is-flock" "/the-ordinance" "/faq" "/take-action" "/consent-withdrawn" "/liberty-is-not-the-price-of-safety" "/yard-signs" "/about" }}
+{{- with site.GetPage . }}
+- [{{ .Title }}]({{ template "txtlink" . }}): {{ template "blurb" . }}
+{{- end }}
+{{- end }}
+{{- with site.GetPage "/the-ordinance" }}
+{{- with .Resources.GetMatch "*.pdf" }}
+- [Draft ordinance (PDF)]({{ .Permalink }}): The proposed ordinance as a printable document.
+{{- end }}
+{{- end }}
+
+## Updates
+
+Dated posts covering council meetings, emails with officials, records requests, rallies, and news, newest first.
+{{ with site.GetPage "/updates" }}
+{{- range .Pages.ByDate.Reverse }}
+- [{{ .Title }}]({{ template "txtlink" . }}) ({{ .Date.Format "2006-01-02" }}): {{ template "blurb" . }}
+{{- end }}
+{{- end }}
+
+## Elected officials (Town of Easton)
+
+These are the officials the campaign asks residents to contact. Town Council meetings are broadcast on Mid Shore Community Television (MCTV98) and streamed at https://www.eastonmd.gov/129/Agendas-Minutes.
+{{ range site.Data.council }}
+- {{ .name }}, {{ .role }}: {{ .email }}
+{{- end }}
+
+## Get involved and follow along
+
+- [Take Action]({{ "take-action/" | absURL }}): Council contacts, meeting schedule, and the community Discord.
+- [Discord]({{ site.Params.organizing.discord_url }}): The DeFlock Easton community server.
+- [Substack](https://gettheflockouttahere.substack.com/): Long-form essays and email updates.
+- [YouTube](https://www.youtube.com/channel/UC544csPd_zgQtw8L73BeoxA): Videos of council meetings with commentary, and footage of local cameras.
+
+## Optional
+
+- [Home page]({{ "index.txt" | absURL }}): The campaign's opening argument, the open-questions table, and national news coverage of Flock Safety.
+- [RSS feed of updates]({{ "updates/index.xml" | absURL }})
+- [Sitemap]({{ "sitemap.xml" | absURL }})
+- [Source code](https://github.com/simulacra10/gettheflockouttahere.org): The site is open source under the MIT License.
+
+Every page on this site also has a plain-text version at the same path ending in index.txt. The links above use those versions. Drop index.txt from a link to get the HTML page.
