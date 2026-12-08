@@ -5,6 +5,9 @@ Format based on Keep a Changelog (keepachangelog.com).
 
 ## [Unreleased]
 ### Added
+- schema.org structured data (JSON-LD) in every page head: Organization
+  and WebSite for the campaign, plus Article for each update. Updates
+  now use `og:type` article, and pages carry `og:site_name`/`og:locale`.
 - `/llms.txt` (llmstxt.org), generated on every build from
   `themes/deflock/layouts/index.llms.txt` via a new `LLMS` output format
   on the home page. It describes the campaign and lists key pages, every
@@ -13,6 +16,9 @@ Format based on Keep a Changelog (keepachangelog.com).
   plain-text `index.txt` rendition, and drafts are excluded automatically.
 - Added a `summary` to the Talbot County Council survey results post so
   its listing (and llms.txt entry) isn't an auto-truncated excerpt.
+### Changed
+- Site tagline and description now say "Easton, MD", matching how people
+  search (e.g. "flock easton md"); the tagline is the home page title.
 
 ## [2026-11-07]
 ### Fixed
