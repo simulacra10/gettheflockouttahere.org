@@ -10,3 +10,6 @@
 # even though the underlying file bytes are correct UTF-8 the whole time.
 /*.txt
   Content-Type: text/plain; charset=utf-8
+  # The .txt copies duplicate the HTML pages; keep them out of search
+  # results so Google ranks the HTML versions instead.
+  X-Robots-Tag: noindex

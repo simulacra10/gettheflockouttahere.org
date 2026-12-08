@@ -14,6 +14,9 @@ main:
     pageRef: "/consent-withdrawn/"
     parent: "essays"
     weight: 30
+  - name: "Easton's Cameras"
+    pageRef: "/flock-cameras-easton-md/"
+    weight: 25
   - name: "The Ordinance"
     pageRef: "/the-ordinance/"
     weight: 30

@@ -1,8 +1,11 @@
 ---
 title: "Every car that passes gets read."
+kicker: "Flock license plate cameras in Easton, MD"
 subhead: "Easton already has three Flock Safety automatic license plate reader cameras installed. That is three too many. Here's what that means and how to help get them removed."
-description: "Easton already has three Flock Safety automatic license plate reader cameras installed. That is three too many. Here's what that means and how to help get them removed."
+description: "Easton, MD already has three Flock Safety license plate reader cameras, at the Lowe's shopping area on Glebe Road. That is three too many. Here's what that means and how to help get them removed."
 ---
+Three Flock Safety license plate reader cameras watch the roads into and through the Lowe's shopping area on Glebe Road in Easton, Maryland. Every car that drives past them is photographed, its plate read, and its time and location recorded. The Easton Police Department also quietly trialed an Axon plate reader on Elliott Road in 2026. [See where the cameras are and what the Town has said.](/flock-cameras-easton-md/)
+
 Americans have always understood that government power needs limits. Before the Revolution, British officials used general warrants and writs of assistance to search broadly without naming a specific person, place, or crime. The Founding generation rejected that kind of power because government should not be allowed to investigate everyone in the hope of finding someone who has done something wrong.
 
 That principle does not end when we leave our homes. Driving on a public street means other people may see us. It does not mean the government should be allowed to identify us, record where we went, build a searchable history of our movements, and store that information in case it becomes useful later. Being seen in public is not the same as consenting to government surveillance.

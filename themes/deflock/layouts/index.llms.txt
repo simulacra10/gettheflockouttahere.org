@@ -30,7 +30,7 @@
 - **Principles:** Being visible in public is not consent to being tracked. Suspicionless mass collection resembles the general warrants and writs of assistance that the American founders rejected. Easton never asked residents to consent to this surveillance.
 
 ## Key pages
-{{ range slice "/what-is-flock" "/the-ordinance" "/faq" "/take-action" "/consent-withdrawn" "/liberty-is-not-the-price-of-safety" "/yard-signs" "/about" }}
+{{ range slice "/flock-cameras-easton-md" "/what-is-flock" "/the-ordinance" "/faq" "/take-action" "/consent-withdrawn" "/liberty-is-not-the-price-of-safety" "/yard-signs" "/about" }}
 {{- with site.GetPage . }}
 - [{{ .Title }}]({{ template "txtlink" . }}): {{ template "blurb" . }}
 {{- end }}

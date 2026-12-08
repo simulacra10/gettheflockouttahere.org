@@ -5,6 +5,16 @@ Format based on Keep a Changelog (keepachangelog.com).
 
 ## [Unreleased]
 ### Added
+- "Flock Cameras in Easton, MD" page at `/flock-cameras-easton-md/`
+  (camera locations, the Axon trial, open questions, what the Town has
+  said, timeline). It replaces the never-published `local-status` page,
+  whose old path now redirects here, and is in the main menu as
+  "Easton's Cameras" and first in llms.txt.
+- Home page kicker ("Flock license plate cameras in Easton, MD", from a
+  new `kicker` front matter param) and a local opening paragraph linking
+  to the new page.
+- `X-Robots-Tag: noindex` on `.txt` files so Google indexes the HTML
+  pages rather than their plain-text copies.
 - schema.org structured data (JSON-LD) in every page head: Organization
   and WebSite for the campaign, plus Article for each update. Updates
   now use `og:type` article, and pages carry `og:site_name`/`og:locale`.
